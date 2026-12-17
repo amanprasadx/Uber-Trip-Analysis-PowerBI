@@ -204,7 +204,7 @@ Uber-Trip-Analysis-PowerBI/
 
 | Project Resource | Link |
 |---|---|
-| Power BI Dashboard | [Download PBIX](AM%20Uber%20Trips%20Dashboard.pbix) |
+| Power BI | [Download PBIX](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/raw/refs/heads/main/AM%20Uber%20Trips%20Dashboard.pbix)
 | Excel Dataset | [Download Excel](Uber%20Trip%20Details.xlsx) |
 | Business Problem Statement | [View PPTX](Uber%20Problem%20Statement.pptx) |
 | Data Model | [View Image](Data%20Modeling.png) |
