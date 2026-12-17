@@ -204,7 +204,7 @@ Uber-Trip-Analysis-PowerBI/
 
 | Project Resource | Link |
 |---|---|
-| Power BI | https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/raw/refs/heads/main/AM_Uber%20Trips%20Dashboard.pbix?utm_source=chatgpt.com
+| Power BI | [📥 Download Dashboard](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/raw/main/AM_Uber%20Trips%20Dashboard.pbix)
 | Excel Dataset | [Download Excel](Uber%20Trip%20Details.xlsx) |
 | Business Problem Statement | [View PPTX](Uber%20Problem%20Statement.pptx) |
 | Data Model | [View Image](Data%20Modeling.png) |
