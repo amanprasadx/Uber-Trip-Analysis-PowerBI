@@ -130,28 +130,18 @@ Based on the displayed dashboard values:
 ## 📁 7. Project Folder Structure
 
 ```text
-uber-trip-analysis-powerbi/
+Uber-Trip-Analysis-PowerBI/
 │
 ├── README.md
-│
-├── Dashboard/
-│   └── Uber_Trips_Dashboard.pbix
-│
-├── Problem_Statement/
-│   └── Uber_Problem_Statement.pptx
-│
-├── Data_Modeling/
-│   └── Data_Modeling.webp
-│
-├── DAX/
-│   ├── Most_Frequent_Pickup.webp
-│   ├── Most_Frequent_Dropoff.webp
-│   └── Location_Analysis_DAX.txt
-│
-└── Screenshots/
-    ├── 01_Overview.webp
-    ├── 02_Time_Analysis.webp
-    └── 03_Details_Tab.webp
+├── AM Uber Trips Dashboard.pbix
+├── Data Modeling.png
+├── Details Tab.png
+├── Most Frequent Drop Off.png
+├── Most Frequent Pickup.png
+├── Overview Analysis.png
+├── Time Analysis.png
+├── Uber Problem Statement.pptx
+└── Uber Trip Details.xlsx
 ```
 ---
 ## 📂 8. Project Files & Documentation
