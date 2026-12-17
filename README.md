@@ -189,7 +189,7 @@ Based on the displayed dashboard values:
 Uber-Trip-Analysis-PowerBI/
 │
 ├── README.md
-├── AM Uber Trips Dashboard.pbix
+├── AM_Uber Trips Dashboard.pbix
 ├── Data Modeling.png
 ├── Details Tab.png
 ├── Most Frequent Drop Off.png
@@ -204,7 +204,7 @@ Uber-Trip-Analysis-PowerBI/
 
 | Project Resource | Link |
 |---|---|
-| Power BI | [Download PBIX](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/raw/refs/heads/main/AM%20Uber%20Trips%20Dashboard.pbix)
+| Power BI | [View Power BI Dashboard](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/AM%20Uber%20Trips%20Dashboard.pbix)
 | Excel Dataset | [Download Excel](Uber%20Trip%20Details.xlsx) |
 | Business Problem Statement | [View PPTX](Uber%20Problem%20Statement.pptx) |
 | Data Model | [View Image](Data%20Modeling.png) |
