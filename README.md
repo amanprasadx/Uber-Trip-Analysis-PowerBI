@@ -1,46 +1,68 @@
-# 🚖 Uber Trip Analysis Dashboard | Power BI
+# 🚖 Uber Trip Analysis | Power BI Dashboard
 
-**Developer:** Aman Prasad  
-**Domain:** Transportation & Mobility Analytics  
-**Tools:** Power BI | Power Query | DAX | Excel
+## 📌 Project Overview
 
----
+The **Uber Trip Analysis** project is an interactive Power BI dashboard designed to analyze Uber trip data and understand booking trends, revenue performance, trip distance, customer behavior, and operational efficiency.
 
-## 📌 1. Project Overview
+This project uses data analysis and visualization to convert raw trip records into meaningful business insights that can support better decision-making.
 
-The Uber Trip Analysis project focuses on analyzing trip-level data to understand booking trends, revenue performance, customer travel behaviour and operational efficiency.
+## 🎯 Business Problem
 
-An interactive Power BI dashboard was developed to transform raw trip data into meaningful business insights and support data-driven decision-making.
+Uber generates a large volume of trip data every day. Analyzing this information manually can make it difficult to identify important business trends and operational challenges.
 
-## 🎯 2. Business Problem Statement
+### Key Business Problems
 
-Uber generates thousands of trip records every day, making it difficult for stakeholders to understand booking trends, revenue performance, customer travel behaviour and operational efficiency.
+- Difficulty tracking daily and monthly booking trends.
+- Limited visibility into revenue and booking performance.
+- Challenges identifying popular pickup and drop-off locations.
+- Difficulty understanding customer travel patterns.
+- Challenges analyzing peak booking days and hours.
+- Need for better insights into vehicle and payment preferences.
 
-### Business Challenges
+## 💡 Business Solutions
 
-- Difficulty identifying peak demand periods.
-- Challenges in optimizing driver allocation.
-- Limited visibility into booking and revenue performance.
-- Slow decision-making due to manual reporting.
+This Power BI dashboard provides:
 
-### Business Objectives
+- Interactive analysis of bookings and revenue.
+- Daily, weekly, and hourly booking trend analysis.
+- Identification of frequent pickup and drop-off locations.
+- Vehicle type and payment method analysis.
+- Trip distance and trip duration analysis.
+- Detailed trip-level information for further investigation.
 
-- Monitor overall booking performance.
-- Analyze revenue and trip distance.
-- Compare payment methods and vehicle categories.
-- Identify popular pickup and drop-off locations.
-- Analyze peak booking hours and days.
-- Understand customer travel patterns.
+## 🛠️ Tools & Technologies
 
----
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Dataset preparation |
+| Power BI Desktop | Dashboard development |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures and calculations |
+| Data Modeling | Table relationships |
+| Data Visualization | Business insights |
 
-## 📊 3. Dashboard KPI Analysis
+## 📊 Key Performance Indicators (KPIs)
 
-### Dashboard 1 – Overview Analysis
+The dashboard tracks the following KPIs:
 
-**Filter Applied:** June 2024 | Manhattan
+- Total Bookings
+- Total Booking Value
+- Average Booking Value
+- Total Trip Distance
+- Average Trip Distance
+- Average Trip Time
 
-| KPI | Dashboard Value |
+## 🖥️ Dashboard Overview
+
+### 1. Overview Analysis
+
+Provides an overview of booking performance, revenue, trip distance, and average trip duration.
+
+![Uber Overview Dashboard](Screenshots/Overview%20Analysis.png)
+
+**Key metrics displayed:**
+
+| KPI | Value |
 |---|---:|
 | Total Bookings | 64.0K |
 | Total Booking Value | $922.7K |
@@ -49,19 +71,17 @@ Uber generates thousands of trip records every day, making it difficult for stak
 | Average Trip Distance | 3 Miles |
 | Average Trip Time | 15 Min |
 
-**Visualizations:**
-- Booking analysis by payment type.
-- Day vs Night trip analysis.
-- Vehicle type performance.
-- Daily booking trends.
-- Pickup and drop-off location analysis.
-- Dynamic measure selection.
+*These values represent the June 2024 Manhattan filter shown in the dashboard.*
 
-### Dashboard 2 – Time Analysis
+### 2. Time Analysis
 
-**Filter Applied:** June 2024 | All Cities
+Analyzes booking trends across different days and time periods to understand demand patterns.
 
-| KPI | Dashboard Value |
+![Uber Time Analysis](Screenshots/Time%20Analysis.png)
+
+**Key metrics displayed:**
+
+| KPI | Value |
 |---|---:|
 | Total Bookings | 103.7K |
 | Total Booking Value | $1.6M |
@@ -70,14 +90,9 @@ Uber generates thousands of trip records every day, making it difficult for stak
 | Average Trip Distance | 3 Miles |
 | Average Trip Time | 16 Min |
 
-**Visualizations:**
-- Pickup time analysis.
-- Bookings by day of the week.
-- Hour vs Day heatmap.
-- Peak booking hour analysis.
-- Weekly demand trends.
+*These values represent the June 2024, All Cities filter shown in the dashboard.*
 
-### Daily Booking Analysis
+**Daily Booking Analysis**
 
 | Day | Total Bookings |
 |---|---:|
@@ -89,9 +104,13 @@ Uber generates thousands of trip records every day, making it difficult for stak
 | Saturday | 18.7K |
 | Sunday | 19.2K |
 
-**Observation:** Sunday has the highest displayed booking volume, while Friday has the lowest.
+### 3. Details Tab
 
-### Dashboard 3 – Details Tab
+Provides detailed trip-level information for deeper analysis.
+
+![Uber Trip Details](Screenshots/Details%20Tab.png)
+
+Information includes:
 
 - Trip ID
 - Pickup Date
@@ -103,38 +122,29 @@ Uber generates thousands of trip records every day, making it difficult for stak
 - Pickup Location
 - Drop-off Location
 
----
+## 🧩 Data Modeling
 
-## 🛠️ 4. Tools & Technologies
+The project uses the following tables:
 
-| Tool | Purpose |
-|---|---|
-| Power BI | Interactive dashboard development |
-| Power Query | Data cleaning and transformation |
-| DAX | Measures and calculations |
-| Excel | Dataset management |
-| Data Modeling | Table relationships |
-| Data Visualization | Business insights |
+1. **Trip Details** – Main trip transaction data.
+2. **Location Table** – Pickup and drop-off location information.
+3. **Calendar Table** – Date-based analysis.
+4. **Dynamic Measure** – Supports dynamic measure selection.
 
----
+![Data Modeling](Data_Modeling/Data%20Modeling.png)
 
-## 🗂️ 5. Data Modeling
+**Relationships:**
 
-The data model contains four tables:
+- Pickup LocationID relationship – Active.
+- Drop-off LocationID relationship – Inactive.
+- Calendar date relationship – Used for date analysis.
+- Dynamic Measure table – Disconnected table.
 
-1. Trip Details – Main transaction table.
-2. Location Table – City, location and LocationID.
-3. Calendar Table – Date-based analysis.
-4. Dynamic Measure – Dynamic metric selection.
+## 🧮 DAX Analysis
 
-### Relationship Configuration
+DAX is used to create measures and perform advanced calculations.
 
-- Pickup LocationID: Active relationship.
-- Drop-off LocationID: Inactive relationship.
-- Calendar Table: Date relationship.
-- Dynamic Measure: Disconnected table.
-
-### Important DAX Functions
+**Important DAX functions used:**
 
 - SUMMARIZE()
 - ADDCOLUMNS()
@@ -144,117 +154,84 @@ The data model contains four tables:
 - CONCATENATEX()
 - COUNT()
 
-### Key DAX Measures
+### Most Frequent Pickup Point
 
-- Most Frequent Pickup Point
-- Most Frequent Drop-off Point
+Identifies the most frequently used pickup locations.
 
----
+![Most Frequent Pickup](DAX_Analysis/Most%20Frequent%20Pickup.png)
 
-## 📈 6. Business Insights
+### Most Frequent Drop-off Point
 
-Based on the displayed dashboard values:
+Identifies the most frequently used drop-off locations.
 
-1. Sunday records the highest daily booking volume at 19.2K.
-2. Friday records the lowest daily booking volume at 9.3K.
-3. Uber Pay represents approximately 68% of bookings in the Overview dashboard.
-4. Day Trips account for approximately 66% of bookings.
-5. UberX has the highest booking volume among the displayed vehicle categories.
-6. The Time Analysis dashboard shows approximately 103.7K bookings across all cities.
+![Most Frequent Drop Off](DAX_Analysis/Most%20Frequent%20Drop%20Off.png)
 
-*Note: These observations reflect the displayed dashboard filters and figures.*
+## 🔍 Key Business Insights
 
----
+Based on the displayed dashboard results:
 
-## 📁 7. Project Folder Structure
+1. Sunday recorded the highest daily bookings at 19.2K.
+2. Friday recorded the lowest daily bookings at 9.3K.
+3. Uber Pay accounted for approximately 68% of payments.
+4. Day trips represented approximately 66% of trips.
+5. UberX recorded the highest number of vehicle bookings.
+
+**Business Recommendations**
+
+- Improve driver availability during high-demand periods.
+- Monitor low-booking days to understand demand changes.
+- Analyze popular pickup and drop-off locations for better driver allocation.
+- Monitor payment preferences to improve customer convenience.
+- Use trip duration and distance data to evaluate operational performance.
+
+## 📁 Project Folder Structure
 
 ```text
 Uber-Trip-Analysis-PowerBI/
 │
 ├── README.md
-│
-├── AM Uber Trips Dashboard.pbix
-├── Data Modeling.png
-├── Details Tab.png
-├── Most Frequent Drop Off.png
-├── Most Frequent Pickup.png
-├── Overview Analysis.png
-├── Time Analysis.png
-├── Uber Problem Statement.pptx
-└── Uber Trip Details.xlsx
+├── Dashboard/
+│   └── AM_Uber Trips Dashboard.pbix
+├── Dataset/
+│   └── Uber Trip Details.xlsx
+├── Problem_Statement/
+│   └── Uber Problem Statement.pptx
+├── Data_Modeling/
+│   └── Data Modeling.png
+├── DAX_Analysis/
+│   ├── Most Frequent Pickup.png
+│   └── Most Frequent Drop Off.png
+└── Screenshots/
+    ├── Overview Analysis.png
+    ├── Time Analysis.png
+    └── Details Tab.png
 ```
 
----
+## 📥 Project Files
 
-## 📂 8. Project Files & Documentation
+- [Download Power BI Dashboard](Dashboard/AM_Uber%20Trips%20Dashboard.pbix)
+- [Download Dataset](Dataset/Uber%20Trip%20Details.xlsx)
+- [View Business Problem Statement](Problem_Statement/Uber%20Problem%20Statement.pptx)
+- [View Data Model](Data_Modeling/Data%20Modeling.png)
+- [View Pickup Point DAX](DAX_Analysis/Most%20Frequent%20Pickup.png)
+- [View Drop-off Point DAX](DAX_Analysis/Most%20Frequent%20Drop%20Off.png)
 
-All files are available in the GitHub repository root directory.
+## 🌐 Live Dashboard
 
-### Power BI Dashboard
+**Power BI Service:** Replace this line with your published Power BI report URL after publishing.
 
-[📊 Download Uber Trips Dashboard (.pbix)](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/AM%20Uber%20Trips%20Dashboard.pbix)
-
-### Dashboard Screenshots
-
-- [01. Overview Analysis](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Overview%20Analysis.png)
-- [02. Time Analysis](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Time%20Analysis.png)
-- [03. Details Tab](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Details%20Tab.png)
-
-### Data Modeling
-
-- [Data Modeling Documentation](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Data%20Modeling.png)
-
-### DAX Calculations
-
-- [Most Frequent Pickup Point – DAX](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Most%20Frequent%20Pickup.png)
-- [Most Frequent Drop-off Point – DAX](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Most%20Frequent%20Drop%20Off.png)
-
-### Dataset
-
-- [Uber Trip Details – Excel Dataset](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Uber%20Trip%20Details.xlsx)
-
-### Business Problem Statement
-
-- [Uber Problem Statement – PowerPoint](https://github.com/amanprasadx/Uber-Trip-Analysis-PowerBI/blob/main/Uber%20Problem%20Statement.pptx)
-
----
-
-## 🌐 9. Live Power BI Dashboard
-
-🚀 **[View Interactive Uber Trip Analysis Dashboard](PASTE_YOUR_PUBLISHED_POWER_BI_URL_HERE)**
-
-*Replace this placeholder with your actual published Power BI report URL.*
-
----
-
-## ⚠️ 10. Data Validation
-
-- Check missing and duplicate records.
-- Validate Trip IDs and Location IDs.
-- Verify active and inactive relationships.
-- Compare KPI values using consistent filters.
-- Validate DAX calculations against source records.
-
----
-
-## 🏁 11. Conclusion
-
-The Uber Trip Analysis project demonstrates practical skills in Power BI dashboard development, data cleaning, DAX calculations, data modeling and business analytics.
-
-The interactive dashboards help stakeholders understand booking performance, revenue trends, customer travel patterns and operational efficiency.
-
----
-
-## 👨‍💻 Developed By
+## 👨‍💻 Author
 
 **Aman Prasad**
 
-Data Analytics | Power BI | SQL | Python
+- GitHub: [amanprasadx](https://github.com/amanprasadx)
+- LinkedIn: [Aman Prasad](https://www.linkedin.com/in/aman-prasad-07293b212/)
+- Email: amanprasad3984@gmail.com
 
-### Connect With Me
+## ⭐ Conclusion
 
-- **Email:** [amanprasad3984@gmail.com](mailto:amanprasad3984@gmail.com)
-- **LinkedIn:** [Aman Prasad](https://www.linkedin.com/in/aman-prasad-07293b212/)
-- **GitHub:** [amanprasadx](https://github.com/amanprasadx)
+The Uber Trip Analysis project demonstrates how Power BI, Excel, data modeling, and DAX can be used to analyze trip data and generate actionable business insights.
 
-⭐ If you find this project useful, consider giving this repository a star!
+This project highlights practical skills in data cleaning, data modeling, KPI development, DAX calculations, and interactive dashboard creation.
+
+**If you find this project useful, please give the repository a ⭐!**
